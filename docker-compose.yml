@@ -1,7 +1,7 @@
 
 services:
   mongo:
-    image: mongo:7.0   # Última versión estable
+    image: mongo:8.0
     container_name: mongo_db
     restart: always
     ports:
